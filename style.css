@@ -799,6 +799,16 @@ a {
   color: var(--color-text-muted);
 }
 
+/* Portrait app screenshots: show the full screen instead of cropping */
+.work-image.fit-contain img {
+  object-fit: contain;
+  padding: clamp(0.75rem, 8%, 1.75rem);
+}
+
+.work-card:hover .work-image.fit-contain img {
+  transform: scale(1.05);
+}
+
 .project-modal-overlay {
   position: fixed;
   inset: 0;
@@ -967,6 +977,28 @@ a {
   outline-offset: 3px;
 }
 
+.unistory-modal .modal-feature-list {
+  margin: 0.6rem 0 0 1.2rem;
+  color: var(--color-text-muted);
+}
+
+.unistory-modal .modal-feature-list li + li {
+  margin-top: 0.35rem;
+}
+
+/* Portrait app screenshots: fit the whole screen in the gallery window */
+.unistory-modal .gallery-window img {
+  width: auto;
+  max-width: 100%;
+  max-height: 460px;
+  object-fit: contain;
+}
+
+.unistory-modal button:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 3px;
+}
+
 @media (max-width: 900px) {
   .modal-gallery {
     grid-template-columns: 1fr;
@@ -979,6 +1011,10 @@ a {
 
   .gallery-window {
     min-height: 240px;
+  }
+
+  .unistory-modal .gallery-window img {
+    max-height: 380px;
   }
 }
 

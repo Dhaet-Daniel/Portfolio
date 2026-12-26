@@ -85,6 +85,27 @@
       margin: 0;
     }
 
+    .service-card p.service-stack {
+      margin-top: 1.2rem;
+      font-size: 0.82rem;
+      line-height: 1.7;
+      color: #8fa8ff;
+    }
+
+    .service-badge {
+      display: inline-block;
+      margin-top: 1.2rem;
+      padding: 0.35rem 0.9rem;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #8fa8ff;
+      background: rgba(79, 124, 255, 0.12);
+      border: 1px solid rgba(79, 124, 255, 0.3);
+      border-radius: 999px;
+    }
+
     /* Extra polish – add a subtle glow on hover */
     .service-card::after {
       content: '';
@@ -143,58 +164,79 @@
     <h2 class="section-title">My Services</h2>
     <div class="services-grid">
       
-      <!-- Card 1: Frontend Development -->
+      <!-- Card 1: Software & Application Development -->
       <div class="service-card">
         <i class='bx bx-code-alt'></i>
-        <h3>Frontend Development</h3>
+        <h3>01. Software &amp; Application Development</h3>
         <p>
-          Building responsive, high‑performance interfaces using modern frameworks like React, JavaScript, HTML5, CSS3, and ensuring cross‑browser compatibility.
+          Designing and developing functional software applications that address real-world challenges. From application architecture and business logic to implementation and deployment, I build practical software solutions using modern programming technologies.
         </p>
+        <p class="service-stack">Python · JavaScript · PHP · React · FastAPI</p>
+        <span class="service-badge">Core service</span>
       </div>
 
-      <!-- Card 2: Backend & APIs -->
+      <!-- Card 2: Web Development & Engineering -->
+      <div class="service-card">
+        <i class='bx bx-window-open'></i>
+        <h3>02. Web Development &amp; Engineering</h3>
+        <p>
+          Building modern, responsive web applications and platforms with intuitive interfaces, reliable functionality, and performance in mind. I work across frontend and backend development to deliver cohesive web solutions.
+        </p>
+        <p class="service-stack">React · TypeScript · JavaScript · HTML5 · CSS3 · Tailwind CSS</p>
+        <span class="service-badge">Core service</span>
+      </div>
+
+      <!-- Card 3: Backend, APIs & Database Engineering -->
       <div class="service-card">
         <i class='bx bx-server'></i>
-        <h3>Backend & APIs</h3>
+        <h3>03. Backend, APIs &amp; Database Engineering</h3>
         <p>
-          Creating scalable server‑side logic, RESTful APIs, and database integration with Node.js, Python, PHP, and MySQL.
+          Developing server-side applications, RESTful APIs, database architectures, and data management solutions that enable applications to communicate, process information, and operate reliably.
         </p>
+        <p class="service-stack">FastAPI · Node.js · Python · PostgreSQL · MySQL · SQL</p>
+        <span class="service-badge">Core service</span>
       </div>
 
-      <!-- Card 3: UI/UX Design -->
+      <!-- Card 4: AI & Data-Driven Solutions -->
+      <div class="service-card">
+        <i class='bx bx-brain'></i>
+        <h3>04. AI &amp; Data-Driven Solutions</h3>
+        <p>
+          Developing intelligent applications and data-driven systems that transform information into actionable insights. I explore machine learning, data processing, predictive modelling, and AI integration to solve practical problems.
+        </p>
+        <p class="service-stack">Python · Pandas · Scikit-learn · Data Analytics · Machine Learning · AI Integration</p>
+        <span class="service-badge">Core interest</span>
+      </div>
+
+      <!-- Card 5: Cybersecurity & Secure Development -->
+      <div class="service-card">
+        <i class='bx bx-shield-quarter'></i>
+        <h3>05. Cybersecurity &amp; Secure Development</h3>
+        <p>
+          Applying security-conscious development practices to build more resilient applications and digital systems. This includes authentication, access control, secure API implementation, vulnerability awareness, and fundamental security testing.
+        </p>
+        <p class="service-stack">Application Security · Authentication · Access Control · Security Testing · Network Security Fundamentals</p>
+        <span class="service-badge">Core interest</span>
+      </div>
+
+      <!-- Card 6: UI/UX & Interface Design -->
       <div class="service-card">
         <i class='bx bx-palette'></i>
-        <h3>UI/UX Design</h3>
+        <h3>06. UI/UX &amp; Interface Design</h3>
         <p>
-          Designing intuitive, user‑centered interfaces with Figma, wireframing, prototyping, and interactive design systems.
+          Designing intuitive, accessible, and visually engaging interfaces that make digital products easier to understand and use. I translate ideas and requirements into structured layouts, wireframes, prototypes, and functional user experiences.
         </p>
+        <p class="service-stack">Figma · Wireframing · Prototyping · Responsive Design · Design Systems</p>
       </div>
 
-      <!-- Card 4: Full‑Stack Development -->
+      <!-- Card 7: Systems Integration & Technical Solutions -->
       <div class="service-card">
         <i class='bx bx-layer'></i>
-        <h3>Full‑Stack Solutions</h3>
+        <h3>07. Systems Integration &amp; Technical Solutions</h3>
         <p>
-          End‑to‑end web application development from frontend to backend, database management, and deployment.
+          Connecting applications, databases, platforms, and existing technologies to improve information flow and operational efficiency. I also provide technical troubleshooting, system configuration, deployment assistance, and ongoing support.
         </p>
-      </div>
-
-      <!-- Card 5: Performance Optimization -->
-      <div class="service-card">
-        <i class='bx bx-tachometer'></i>
-        <h3>Performance SEO</h3>
-        <p>
-          Speed audits, SEO best practices, Core Web Vitals improvements, and accessibility enhancements.
-        </p>
-      </div>
-
-      <!-- Card 6: Maintenance & Support -->
-      <div class="service-card">
-        <i class='bx bx-support'></i>
-        <h3>Maintenance & Support</h3>
-        <p>
-          Ongoing website maintenance, security updates, bug fixes, and technical consulting.
-        </p>
+        <p class="service-stack">REST APIs · Database Integration</p>
       </div>
 
     </div>

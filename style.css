@@ -264,7 +264,7 @@ a {
 .hero-title-main,
 .hero-title-accent {
   display: block;
-  font-size: clamp(42px, 7.2vw, 82px);
+  font-size: clamp(30px, 4.8vw, 54px);
 }
 
 .hero-title-main {
@@ -280,7 +280,7 @@ a {
   font-size: 17px;
   line-height: 1.75;
   max-width: 620px;
-  margin: 0 0 8px;
+  margin: 60px 0 8px;
   color: var(--color-text-muted);
 }
 

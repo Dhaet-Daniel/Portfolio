@@ -25,14 +25,14 @@
   <div class="container">
     <h2 class="section-title">Recent Works</h2>
     <div class="work-grid">
-      <!-- Project 1 -->
+      <!-- Project 1: Nzoli Charity Foundations -->
       <div class="work-card">
         <div class="work-image">
-          <img src="assets/daniel.png" alt="Project 1"/>
-          <div class="work-overlay"><a href="#" class="view-btn">View Project</a></div>
+          <img src="assets/projects/nzoli-charity-foundation/nzoli-1.png" alt="Nzoli Charity Foundations website" loading="lazy"/>
+          <div class="work-overlay"><a href="#" class="view-btn" data-project="nzoli">View Project</a></div>
         </div>
-        <h3 class="work-title">Modern Portfolio</h3>
-        <p class="work-desc">Responsive web design with smooth animations</p>
+        <h3 class="work-title">Nzoli Charity Foundations</h3>
+        <p class="work-desc">Education and care for vulnerable children in zambia, customed website tailored for Nzoli Charity Organization</p>
       </div>
       <!-- Project 2 -->
       <div class="work-card">
@@ -72,15 +72,15 @@
         <p class="work-category">Cyber Security / Machine Learning</p>
         <p class="work-desc">AI-powered platform that analyzes emails, detects phishing attempts, tracks scan history, and provides an admin command center for monitoring users, scan results, trusted domains, feature requests, and platform activity.</p>
       </div>
-      <!-- UniStory -->
+      <!-- MMconnect -->
       <div class="work-card">
-        <div class="work-image fit-contain">
-          <img src="assets/projects/unistory/home-journey.png" alt="UniStory home screen with the journey progress ring" loading="lazy"/>
-          <div class="work-overlay"><a href="#" class="view-btn" data-project="unistory">View Project</a></div>
+        <div class="work-image">
+          <img src="assets/projects/mmconnect/mmconnect-cover.png" alt="MMconnect app screenshot" loading="lazy"/>
+          <div class="work-overlay"><a href="#" class="view-btn" data-project="mmconnect">View Project</a></div>
         </div>
-        <h3 class="work-title">UniStory</h3>
-        <p class="work-category">Android / Native Mobile Application</p>
-        <p class="work-desc">A personal journal app for university students to document the journey from first lecture to graduation - logging memories, achievements, and goals, where every completed goal unlocks a new chapter on a custom journey progress ring.</p>
+        <h3 class="work-title">MMconnect</h3>
+        <p class="work-category">Android Mobile Application</p>
+        <p class="work-desc">An Android mobile application that helps connect mobile money agents to mobile money users. The app uses live location to track distance between users and agents, then connects the user to the nearest mobile money agent.</p>
       </div>
     </div>
   </div>
@@ -98,6 +98,50 @@
     </div>
   </div>
 </footer>
+
+  <!-- Nzoli Charity Foundations project details modal -->
+  <div class="project-modal-overlay nzoli-modal" id="nzoliModal" aria-hidden="true">
+    <div class="project-modal" role="dialog" aria-modal="true" aria-labelledby="nzoliModalTitle" tabindex="-1">
+      <button class="modal-close" type="button" aria-label="Close Nzoli Charity Foundations project details">&times;</button>
+
+      <div class="modal-head">
+        <div>
+          <span class="modal-badge">Featured Project</span>
+          <h2 class="section-title" id="nzoliModalTitle">Nzoli Charity Foundations</h2>
+        </div>
+      </div>
+
+      <div class="modal-gallery">
+        <button class="modal-nav modal-prev" type="button" aria-label="Show previous screenshot">&#8249;</button>
+        <div class="gallery-window">
+          <img class="gallery-image" src="assets/projects/nzoli-charity-foundation/nzoli-1.png" alt="Nzoli Charity Foundations website" />
+        </div>
+        <button class="modal-nav modal-next" type="button" aria-label="Show next screenshot">&#8250;</button>
+      </div>
+
+      <div class="gallery-thumbs" aria-label="Nzoli Charity Foundations screenshots">
+        <button class="gallery-thumb active" type="button" data-src="assets/projects/nzoli-charity-foundation/nzoli-1.png" data-alt="Nzoli Charity Foundations screenshot 1" aria-label="View screenshot 1">
+          <img src="assets/projects/nzoli-charity-foundation/nzoli-1.png" alt="Screenshot 1 preview" loading="lazy" />
+        </button>
+        <button class="gallery-thumb" type="button" data-src="assets/projects/nzoli-charity-foundation/nzoli-2.png" data-alt="Nzoli Charity Foundations screenshot 2" aria-label="View screenshot 2">
+          <img src="assets/projects/nzoli-charity-foundation/nzoli-2.png" alt="Screenshot 2 preview" loading="lazy" />
+        </button>
+        <button class="gallery-thumb" type="button" data-src="assets/projects/nzoli-charity-foundation/nzoli-3.png" data-alt="Nzoli Charity Foundations screenshot 3" aria-label="View screenshot 3">
+          <img src="assets/projects/nzoli-charity-foundation/nzoli-3.png" alt="Screenshot 3 preview" loading="lazy" />
+        </button>
+        <button class="gallery-thumb" type="button" data-src="assets/projects/nzoli-charity-foundation/nzoli-4.png" data-alt="Nzoli Charity Foundations screenshot 4" aria-label="View screenshot 4">
+          <img src="assets/projects/nzoli-charity-foundation/nzoli-4.png" alt="Screenshot 4 preview" loading="lazy" />
+        </button>
+        <button class="gallery-thumb" type="button" data-src="assets/projects/nzoli-charity-foundation/nzoli-5.png" data-alt="Nzoli Charity Foundations screenshot 5" aria-label="View screenshot 5">
+          <img src="assets/projects/nzoli-charity-foundation/nzoli-5.png" alt="Screenshot 5 preview" loading="lazy" />
+        </button>
+      </div>
+
+      <div class="modal-copy">
+        <p class="modal-copy-label"><strong>Purpose:</strong> Education and care for vulnerable children in Zambia - a custom website tailored for Nzoli Charity Organization.</p>
+      </div>
+    </div>
+  </div>
 
   <!-- Phishing Detector project details modal -->
   <div class="project-modal-overlay" id="phishingModal" aria-hidden="true">
@@ -201,58 +245,60 @@
     </div>
   </div>
 
-  <!-- UniStory project details modal -->
-  <div class="project-modal-overlay unistory-modal" id="unistoryModal" aria-hidden="true">
-    <div class="project-modal" role="dialog" aria-modal="true" aria-labelledby="unistoryModalTitle" tabindex="-1">
-      <button class="modal-close" type="button" aria-label="Close UniStory project details">&times;</button>
+  <!-- MMconnect project details modal -->
+  <div class="project-modal-overlay mmconnect-modal" id="mmconnectModal" aria-hidden="true">
+    <div class="project-modal" role="dialog" aria-modal="true" aria-labelledby="mmconnectModalTitle" tabindex="-1">
+      <button class="modal-close" type="button" aria-label="Close MMconnect project details">&times;</button>
 
       <div class="modal-head">
         <div>
           <span class="modal-badge">Featured Project</span>
-          <h2 class="section-title" id="unistoryModalTitle">UniStory</h2>
+          <h2 class="section-title" id="mmconnectModalTitle">MMconnect</h2>
         </div>
       </div>
 
       <div class="modal-gallery">
         <button class="modal-nav modal-prev" type="button" aria-label="Show previous screenshot">&#8249;</button>
         <div class="gallery-window">
-          <img class="gallery-image" src="assets/projects/unistory/home-journey.png" alt="UniStory home screen with the journey progress ring" />
+          <img class="gallery-image" src="assets/projects/mmconnect/mmconnect-cover.png" alt="MMconnect cover screenshot" />
         </div>
         <button class="modal-nav modal-next" type="button" aria-label="Show next screenshot">&#8250;</button>
       </div>
 
-      <div class="gallery-thumbs" aria-label="UniStory screenshots">
-        <button class="gallery-thumb active" type="button" data-src="assets/projects/unistory/home-journey.png" data-alt="UniStory home screen with the journey progress ring" aria-label="View Journey Progress Ring screenshot">
-          <img src="assets/projects/unistory/home-journey.png" alt="Home Journey preview" loading="lazy" />
+      <div class="gallery-thumbs" aria-label="MMconnect screenshots">
+        <button class="gallery-thumb active" type="button" data-src="assets/projects/mmconnect/mmconnect-cover.png" data-alt="MMconnect cover screenshot" aria-label="View cover screenshot">
+          <img src="assets/projects/mmconnect/mmconnect-cover.png" alt="MMconnect cover preview" loading="lazy" />
         </button>
-        <button class="gallery-thumb" type="button" data-src="assets/projects/unistory/home-journey-2.png" data-alt="UniStory home screen with the journey progress ring, alternate view" aria-label="View Journey Progress Ring alternate screenshot">
-          <img src="assets/projects/unistory/home-journey-2.png" alt="Home Journey alternate preview" loading="lazy" />
+        <button class="gallery-thumb" type="button" data-src="assets/projects/mmconnect/mmconnect-1.png" data-alt="MMconnect screenshot 1" aria-label="View screenshot 1">
+          <img src="assets/projects/mmconnect/mmconnect-1.png" alt="MMconnect screenshot 1 preview" loading="lazy" />
         </button>
-        <button class="gallery-thumb" type="button" data-src="assets/projects/unistory/home-journey-3.png" data-alt="UniStory home screen with the journey progress ring, alternate view" aria-label="View Journey Progress Ring alternate screenshot 2">
-          <img src="assets/projects/unistory/home-journey-3.png" alt="Home Journey alternate preview 2" loading="lazy" />
+        <button class="gallery-thumb" type="button" data-src="assets/projects/mmconnect/mmconnect-2.png" data-alt="MMconnect screenshot 2" aria-label="View screenshot 2">
+          <img src="assets/projects/mmconnect/mmconnect-2.png" alt="MMconnect screenshot 2 preview" loading="lazy" />
         </button>
-        <button class="gallery-thumb" type="button" data-src="assets/projects/unistory/home-journey-4.png" data-alt="UniStory home screen with the journey progress ring, alternate view" aria-label="View Journey Progress Ring alternate screenshot 3">
-          <img src="assets/projects/unistory/home-journey-4.png" alt="Home Journey alternate preview 3" loading="lazy" />
+        <button class="gallery-thumb" type="button" data-src="assets/projects/mmconnect/mmconnect-3.png" data-alt="MMconnect screenshot 3" aria-label="View screenshot 3">
+          <img src="assets/projects/mmconnect/mmconnect-3.png" alt="MMconnect screenshot 3 preview" loading="lazy" />
+        </button>
+        <button class="gallery-thumb" type="button" data-src="assets/projects/mmconnect/mmconnect-4.png" data-alt="MMconnect screenshot 4" aria-label="View screenshot 4">
+          <img src="assets/projects/mmconnect/mmconnect-4.png" alt="MMconnect screenshot 4 preview" loading="lazy" />
+        </button>
+        <button class="gallery-thumb" type="button" data-src="assets/projects/mmconnect/mmconnect-5.png" data-alt="MMconnect screenshot 5" aria-label="View screenshot 5">
+          <img src="assets/projects/mmconnect/mmconnect-5.png" alt="MMconnect screenshot 5 preview" loading="lazy" />
+        </button>
+        <button class="gallery-thumb" type="button" data-src="assets/projects/mmconnect/mmconnect-6.png" data-alt="MMconnect screenshot 6" aria-label="View screenshot 6">
+          <img src="assets/projects/mmconnect/mmconnect-6.png" alt="MMconnect screenshot 6 preview" loading="lazy" />
         </button>
       </div>
 
       <div class="modal-copy">
-        <p class="modal-copy-label"><strong>Purpose:</strong> Give university students a place to document their journey from first lecture to graduation, turning scattered memories, achievements, and goals into one visible story that grows with them.</p>
-        <p class="modal-copy-label"><strong>Technologies Used:</strong> Kotlin, Android SDK, Jetpack (Navigation, Room, ViewModel/LiveData, DataBinding), Material 3.</p>
+        <p class="modal-copy-label"><strong>Purpose:</strong> Connect mobile money users with nearby mobile money agents quickly and reliably.</p>
         <div class="modal-copy-label">
           <strong>Key Features:</strong>
           <ul class="modal-feature-list">
-            <li>Student profile setup with program and year of study</li>
-            <li>Memory, achievement, and goal logging</li>
-            <li>Custom-drawn journey progress ring - every completed goal adds a chapter</li>
-            <li>Photo story with a custom-built circular crop view</li>
-            <li>Internal storage for profile photos with image rotation handling</li>
-            <li>Room persistence with undo-delete across memories, goals, and achievements</li>
-            <li>Material 3 theming with full dark-mode support</li>
-            <li>Empty and error states throughout the flow</li>
+            <li>Live location tracking to measure distance between users and agents</li>
+            <li>Matches users with the nearest available mobile money agent</li>
+            <li>Simple flow for finding and connecting with agents on the go</li>
           </ul>
         </div>
-        <p class="modal-copy-label"><strong>Polish &amp; Quality:</strong> Path-interpolated card animations, press-scale micro-interactions, staggered slide-ins, and a custom progress ring view - building warning-free under Android lint with accessibility, internationalization, and security verified, and tested on a Pixel 9 emulator.</p>
       </div>
     </div>
   </div>

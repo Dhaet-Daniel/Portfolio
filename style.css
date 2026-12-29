@@ -987,7 +987,8 @@ a {
 }
 
 /* Portrait app screenshots: fit the whole screen in the gallery window */
-.unistory-modal .gallery-window img {
+.unistory-modal .gallery-window img,
+.nzoli-modal .gallery-window img {
   width: auto;
   max-width: 100%;
   max-height: 460px;
@@ -1013,7 +1014,8 @@ a {
     min-height: 240px;
   }
 
-  .unistory-modal .gallery-window img {
+  .unistory-modal .gallery-window img,
+  .nzoli-modal .gallery-window img {
     max-height: 380px;
   }
 }
